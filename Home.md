@@ -1,1 +1,5 @@
-Welcome to the tfg-icebollada wiki!
+## Introduction
+In this wiki there is the progress of the development of my Bachelor's Degree Final Project, which consists in a monitoring system for laboratory animals under low cost platform.
+
+## Progress
+* [December]()
