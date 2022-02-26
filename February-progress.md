@@ -1,4 +1,4 @@
-# First week
+# Second week
 Implementation of sensors
 
 * BME680 BREAKOUT: This sensor is a sensor to measure the air quality, temperature, pressure and humidity.
@@ -13,3 +13,30 @@ Implementation of sensors
     * Starting: Reading the [documentation of the sensor](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ccs811-air-quality-sensor.pdf) and installed the [libraries needed](https://www.howtoraspberry.com/2022/02/how-to-use-the-ccs811-gas-sensor-on-raspberry-pi/) [and]https://www.howtoraspberry.com/2022/02/example-python3-script-for-adafruit-mpl115a2/).
     * Problem: Again, found the i2c problem. 
     * Explanation: Found that this sensor is not [compatible with raspberry pi](https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor) anymore 
+
+
+# Third week
+
+* PiCamera: [Installation](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) and test of the camera.
+    * Object recognition: Information found for the object detection. For embebeed systems as raspberry, TensorFlow Lite is a good option. Installation following [this video](https://www.youtube.com/watch?v=mNjXEybFn98)
+    * Mice dataset: Default dataset of TensoFlow Lite hasn't got any dataset to recognize mice.
+    Since I haven't found any mice dataset so far to try with the PiCamera and TensorFlow Lite, I have collected 60 pictures of mice and labeled them as mouse with [labelImg](https://pypi.org/project/labelImg/) following [this video](https://www.youtube.com/watch?v=-ZyFYniGUsw), training a model for object detection using my own data of mice.
+    The dataset has been trained with different models. Selection of the best model to do the detection based on [this video](https://www.youtube.com/watch?v=twtBcfonSyE).
+
+
+* AMG8833: This is a thermal camera sensor.
+    * Starting: Read the [documentation of the sensor](https://learn.adafruit.com/adafruit-amg8833-8x8-thermal-camera-sensor/raspberry-pi-thermal-camera) and installed the [libraries needed](https://howchoo.com/pi/using-a-thermal-camera-with-a-raspberry-pi).
+    * Next step: Execution of the code given as example to see how it works.
+
+* DS18B20: This is a waterproof sensor to measure the temperature.
+    * Starting: Read the [documentation of the sensor](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/) and configuring the system.
+    * Next step: Execution of the [code](https://github.com/israel-dryer/Raspberry-Pi-Sensors/blob/master/ds18b20_single.py) given as example to see how it works.
+
+* AM2315: This sensor is to measure the humidity and temperature.
+    * Starting: Read the [documentation of the sensor](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/), installed the libraries and conected to the raspberry.
+    * Next step: Execution of the code given as example to see how it works.
+
+* Seek thermal camera: As it name says, is a thermal camara, used commonly in devices as phone.
+    * Starting: Connection and installation of some [examples](https://pypi.org/project/seekcamera-python/).
+    * Problem: [Problem](https://github.com/seekthermal/seekcamera-python/issues/14) with libseekcamera.so library, can't be found. 
+    * Solution: Solution found [here](https://developer.thermal.com/support/solutions/articles/48001181458-seek-thermal-sdk-v4-1).
