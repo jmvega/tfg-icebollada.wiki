@@ -10,7 +10,7 @@ Implementation of sensors
         * Plot a graphic: While the sensor is executing, sows 4 graphics in real time to better see the values through the time.
 
 * CCS811: This sensor is to measure the air quality. 
-    * Starting: Reading the [documentation of the sensor](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ccs811-air-quality-sensor.pdf) and installed the [libraries needed](https://www.howtoraspberry.com/2022/02/how-to-use-the-ccs811-gas-sensor-on-raspberry-pi/) [and]https://www.howtoraspberry.com/2022/02/example-python3-script-for-adafruit-mpl115a2/).
+    * Starting: Reading the [documentation of the sensor](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ccs811-air-quality-sensor.pdf) and installed the [libraries needed](https://www.howtoraspberry.com/2022/02/how-to-use-the-ccs811-gas-sensor-on-raspberry-pi/) [and](https://www.howtoraspberry.com/2022/02/example-python3-script-for-adafruit-mpl115a2/).
     * Problem: Again, found the i2c problem. 
     * Explanation: Found that this sensor is not [compatible with raspberry pi](https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor) anymore 
 
