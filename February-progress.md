@@ -40,3 +40,17 @@ Implementation of sensors
     * Starting: Connection and installation of some [examples](https://pypi.org/project/seekcamera-python/).
     * Problem: [Problem](https://github.com/seekthermal/seekcamera-python/issues/14) with libseekcamera.so library, can't be found. 
     * Solution: Solution found [here](https://developer.thermal.com/support/solutions/articles/48001181458-seek-thermal-sdk-v4-1).
+
+
+# Fourth week
+
+* Seek thermal camera: [Installation](https://pypi.org/project/seekcamera-python/) of the necessary requirements.
+    * Problem: The installation doesn't provide the library libseekcamera.so, necessary for the use of it. Found the same problem [here](https://github.com/seekthermal/seekcamera-python/issues/14)
+    * Solution: Solution found [here](https://developer.thermal.com/support/solutions/articles/48001181458-seek-thermal-sdk-v4-1), being able to download the library. It's necessary to sign up and receive the accpetation of the webpage (it can take a while)
+    * Execution: Try to run the samples got on the installation but a problem with opencv appears. Solution found [here](https://www.programmersought.com/article/57453207651).
+
+* Water level sensor: This sensor is used to measure the level of water.
+    * Problem: Try to make it work, since is an analog sensor and the raspberry only works with digital pins. Tried with only digital reads, but the value doesn't change in any moment.
+
+* CCS811
+    * Try to solve the problem found the second week by [stretching the clock on i2c](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/i2c-clock-stretching), but the problems persists.
