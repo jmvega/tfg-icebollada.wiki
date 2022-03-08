@@ -1,0 +1,20 @@
+# First week
+After a talk with the people that is working with the mice about the project, development of some concrete topics.
+
+* PiCamera: There are some problems with the videos that are recording in the laboratory.
+    * Not visible timelines in VLC: Obtain the video in .avi format instead of .h264 with the piCamera using Opencv, and observe that in this format the time is visible in VLC. In any case, 
+    to be sure that this problem is solved, write in the video the time that the video is running.
+    * There was a problem with some jumps and streaks in the videos, but apparently this problem doesn't appear with the execution from the piCamera.
+    * Weight of the video
+    * Compression of the video
+    * Trying different libraries
+    
+* Look for a sensor to measure the ammonia: MQ-135. This value is very important to be taken int account in the laboratory, so will be implemented in the project.
+
+* Find a tool for the user interface: Node-Red.
+    * [Installation](nodered.org/docs/getting-started/raspberrypi) on the raspberry pi.
+    * Learn how it works. [This video](https://www.youtube.com/watch?v=TlPOQHjNqwk) has been very useful.
+    * Try it with AM2315 sensor. 
+    As you can see in the next video, is working in a room with high humidity, that is reduced when the sensor is moved to the window.
+    
+
