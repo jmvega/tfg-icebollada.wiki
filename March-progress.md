@@ -15,9 +15,8 @@ After a talk with the people that is working with the mice about the project, de
     * [Installation](nodered.org/docs/getting-started/raspberrypi) on the raspberry pi.
     * Learn how it works. [This video](https://www.youtube.com/watch?v=TlPOQHjNqwk) has been very useful.
     * Try it with AM2315 sensor. 
-    As you can see in the next video, is working in a room with high humidity, that is reduced when the sensor is moved to the window.
+    * As you can see in the next video, is working in a room with high humidity, that is reduced when the sensor is moved to the window.
 https://user-images.githubusercontent.com/49677607/157238372-cbc018fa-f550-47d4-879d-50ff014effe1.mp4
-    
-    Also thanks to Node-Red, we can see the results in the phone:
+    * Also thanks to Node-Red, we can see the results in the phone:
 ![AM2315-iphone](https://user-images.githubusercontent.com/49677607/157238536-e69774d4-eecd-4f24-b558-a01a45957b84.PNG)
 
