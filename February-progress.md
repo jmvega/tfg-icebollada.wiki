@@ -12,13 +12,13 @@ Implementation of sensors
 * CCS811: This sensor is to measure the air quality. 
     * Starting: Reading the [documentation of the sensor](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ccs811-air-quality-sensor.pdf) and installed the [libraries needed](https://www.howtoraspberry.com/2022/02/how-to-use-the-ccs811-gas-sensor-on-raspberry-pi/) and [these requirements](https://www.howtoraspberry.com/2022/02/example-python3-script-for-adafruit-mpl115a2/).
     * Problem: Again, found the i2c problem. 
-    * Explanation: Found that this sensor is [not compatible with raspberry pi](https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor) anymore 
+    * Explanation: Found that this sensor is [not compatible with raspberry pi](https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor) anymore.
 
 
 # Third week
 
 * PiCamera: [Installation](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) and test of the camera.
-    * Object recognition: Information found for the object detection. For embebeed systems as raspberry, TensorFlow Lite is a good option. Installation following [this video](https://www.youtube.com/watch?v=mNjXEybFn98)
+    * Object recognition: Information found for the object detection. For embebeed systems as raspberry, TensorFlow Lite is a good option. Installation following [this video](https://www.youtube.com/watch?v=mNjXEybFn98).
     * Mice dataset: Default dataset of TensoFlow Lite hasn't got any dataset to recognize mice.
     Since I haven't found any mice dataset so far to try with the PiCamera and TensorFlow Lite, I have collected 60 pictures of mice and labeled them as mouse with [labelImg](https://pypi.org/project/labelImg/) following [this video](https://www.youtube.com/watch?v=-ZyFYniGUsw), training a model for object detection using my own data of mice.
     The dataset has been trained with different models. Selection of the best model to do the detection based on [this video](https://www.youtube.com/watch?v=twtBcfonSyE).
@@ -45,8 +45,8 @@ Implementation of sensors
 # Fourth week
 
 * Seek thermal camera: [Installation](https://pypi.org/project/seekcamera-python/) of the necessary requirements.
-    * Problem: The installation doesn't provide the library libseekcamera.so, necessary for the use of it. Found the same problem [here](https://github.com/seekthermal/seekcamera-python/issues/14)
-    * Solution: Solution found [here](https://developer.thermal.com/support/solutions/articles/48001181458-seek-thermal-sdk-v4-1), being able to download the library. It's necessary to sign up and receive the accpetation of the webpage (it can take a while)
+    * Problem: The installation doesn't provide the library libseekcamera.so, necessary for the use of it. Found the same problem [here](https://github.com/seekthermal/seekcamera-python/issues/14).
+    * Solution: Solution found [here](https://developer.thermal.com/support/solutions/articles/48001181458-seek-thermal-sdk-v4-1), being able to download the library. It's necessary to sign up and receive the acceptation of the webpage (it can take a while).
     * Execution: Try to run the samples got on the installation but a problem with opencv appears. Solution found [here](https://www.programmersought.com/article/57453207651).
 
 * Water level sensor: This sensor is used to measure the level of water.
