@@ -2,7 +2,7 @@
 Implementation of sensors
 
 * BME680 BREAKOUT: This sensor is a sensor to measure the air quality, temperature, pressure and humidity.
-    * Starting: Read the [documentation of the sensor](https://shop.pimoroni.com/products/bme680-breakout) and installed the [libraries needed](https://github.com/pimoroni/bme680-pythonFisrt).
+    * Starting: Read the [documentation of the sensor](https://shop.pimoroni.com/products/bme680-breakout) and installed the [libraries needed](https://github.com/pimoroni/bme680-python).
     * Problem: i2c connections. When executing i2cdetect -y 1, the table appeared empty.
     * Solution: After installing the [requirements](https://learn.pimoroni.com/article/getting-started-with-bme680-breakout) and doing a [research](https://raspberrypi.stackexchange.com/questions/112112/i2c-interface-not-detected) the problem has been solved.
     * Next steps: After being able to obtain the measurements, some additions:
@@ -10,9 +10,9 @@ Implementation of sensors
         * Plot a graphic: While the sensor is executing, sows 4 graphics in real time to better see the values through the time.
 
 * CCS811: This sensor is to measure the air quality. 
-    * Starting: Reading the [documentation of the sensor](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ccs811-air-quality-sensor.pdf) and installed the [libraries needed](https://www.howtoraspberry.com/2022/02/how-to-use-the-ccs811-gas-sensor-on-raspberry-pi/) and [this](https://www.howtoraspberry.com/2022/02/example-python3-script-for-adafruit-mpl115a2/).
+    * Starting: Reading the [documentation of the sensor](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ccs811-air-quality-sensor.pdf) and installed the [libraries needed](https://www.howtoraspberry.com/2022/02/how-to-use-the-ccs811-gas-sensor-on-raspberry-pi/) and [these requirements](https://www.howtoraspberry.com/2022/02/example-python3-script-for-adafruit-mpl115a2/).
     * Problem: Again, found the i2c problem. 
-    * Explanation: Found that this sensor is not [compatible with raspberry pi](https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor) anymore 
+    * Explanation: Found that this sensor is [not compatible with raspberry pi](https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor) anymore 
 
 
 # Third week
@@ -33,10 +33,10 @@ Implementation of sensors
     * Next step: Execution of the [code](https://github.com/israel-dryer/Raspberry-Pi-Sensors/blob/master/ds18b20_single.py) given as example to see how it works.
 
 * AM2315: This sensor is to measure the humidity and temperature.
-    * Starting: Read the [documentation of the sensor](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/), installed the libraries and conected to the raspberry.
+    * Starting: Read the [documentation of the sensor](https://learn.adafruit.com/am2315-encased-i2c-temperature-humidity-sensor/python-circuitpython), installed the libraries and conected to the raspberry.
     * Next step: Execution of the code given as example to see how it works.
 
-* Seek thermal camera: As it name says, is a thermal camara, used commonly in devices as phone.
+* Seek thermal camera: As it name says, is a thermal camara, used commonly in devices as smartphones.
     * Starting: Connection and installation of some [examples](https://pypi.org/project/seekcamera-python/).
     * Problem: [Problem](https://github.com/seekthermal/seekcamera-python/issues/14) with libseekcamera.so library, can't be found. 
     * Solution: Solution found [here](https://developer.thermal.com/support/solutions/articles/48001181458-seek-thermal-sdk-v4-1).
