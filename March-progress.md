@@ -4,6 +4,7 @@ After a talk with the people that is working with the mice about the project, de
 * PiCamera: There are some problems with the videos that are recording in the laboratory.
     * Not visible timelines in VLC: Obtain the video in .avi format instead of .h264 with the piCamera using Opencv, and observe that in this format the time is visible in VLC. In any case, 
     to be sure that this problem is solved, write in the video the time that the video is running.
+![2022-03-09-100832_1920x1080_scrot](https://user-images.githubusercontent.com/49677607/157410178-c5dcfcd7-1891-407c-97f3-60e2111127a5.png)
     * There was a problem with some jumps and streaks in the videos, but apparently this problem doesn't appear with the execution from the piCamera.
     * Weight of the video
     * Compression of the video
