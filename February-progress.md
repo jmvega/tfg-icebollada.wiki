@@ -23,7 +23,7 @@ Implementation of sensors
     Since I haven't found any mice dataset so far to try with the PiCamera and TensorFlow Lite, I have collected 60 pictures of mice and labeled them as mouse with [labelImg](https://pypi.org/project/labelImg/) following [this video](https://www.youtube.com/watch?v=-ZyFYniGUsw), training a model for object detection using my own data of mice.
     The dataset has been trained with different models. Selection of the best model to do the detection based on [this video](https://www.youtube.com/watch?v=twtBcfonSyE).
 In the next video you can see the fastest model (less accurate) with 3 sample images.
-![](https://user-images.githubusercontent.com/49677607/157484733-d9e5510e-2326-4fbf-9147-c7dc5efe29e6.mp4)
+![](https://user-images.githubusercontent.com/49677607/157486225-c680bcaf-e2ad-4fad-99cc-250a9ce491a5.mp4)
 In this one the mice detection is done with a model a bit more accurate. You can see that the values are higher, but it requires that the fps are lower.
 ![](https://user-images.githubusercontent.com/49677607/157484999-20d9628b-ce0c-47be-bfb7-4d1b31a72220.mp4)
 
