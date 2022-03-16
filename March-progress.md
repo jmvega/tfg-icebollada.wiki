@@ -2,8 +2,8 @@
 After a talk with the people that is working with the mice about the project, development of some concrete topics.
 
 * PiCamera: There are some problems with the videos that are recording in the laboratory.
-    * Not visible timelines in VLC: Obtain the video in .avi format instead of .h264 with the piCamera using Opencv, and observe that in this format the time is visible in VLC. In any case, 
-    to be sure that this problem is solved, write in the video the time that the video is running.
+    * Not visible timelines in VLC: Obtain the video in .avi format instead of .h264 with the piCamera using Opencv, and observe that in this format the time is visible in VLC. In any case, to be sure that this problem is solved, write in the video the time that the video is running.
+    * Problem: The times in VLC and in the video wrote in blue doesn't match after some time.
 ![2022-03-09-100832_1920x1080_scrot](https://user-images.githubusercontent.com/49677607/157410178-c5dcfcd7-1891-407c-97f3-60e2111127a5.png)
     * There was a problem with some jumps and streaks in the videos, but apparently this problem doesn't appear with the execution from the piCamera.
     * Weight of the video: The weight obtained for a 1 hour video is 430MB
@@ -25,3 +25,38 @@ After a talk with the people that is working with the mice about the project, de
 <p align="center">
 <img src="https://user-images.githubusercontent.com/49677607/157238536-e69774d4-eecd-4f24-b558-a01a45957b84.PNG" width="280" height="600">
 </p>
+
+# Second week
+
+* Water level sensor: Try with a pause of 1 seconds at the beggining of the code to see if works having a bit of time before starts to measure, but still not working.
+
+* Added in Node-Red a switch to enable the flow or to stop it. Also added nodes to let save the values measured by the sensor in a CSV in the Desktop. Found helpful documentation [here](https://stackoverflow.com/questions/40089644/node-red-output-a-message-to-csv).
+Here is how the final scheme looks like.
+[1.png]
+
+* PiCamera: Try to solve the problem with the timelines in the video, by changing the time writing in the screen to the global time, but the error still persists.
+
+* AMG8833 on Node-Red: Try to show the image on node-red. Based on [this](https://www.youtube.com/watch?v=o97A5IZ9Piw) video, and using also the code downloaded when we first tried the sensor, convert the 8x8 lectures of the sensor to a 32x32 map:
+    1. Exec node:
+        1. Create a list with the 64 values read by the camera, and map them using map_value function.
+        2. Use griddata function to perform the interpolation with the cubic method to obtain a double list of 32x32 values.
+    2. Render image:
+        1. Node red works with JavaScript. In this function, we define the minimun and maximun temperatures among the values of the current read of sensor.
+        2. Calculate the color of the box depending of the temperature in a range between indigo and red.
+        3. In HTML, write the disposition of the boxes to make a map of 32x32.
+    3. Template: To be able to be seen in the user inferface (dashboard).
+[2.png]
+You can see here a video of how it works, where a hand with 2 fingers can be recognised:
+[video]
+
+* AMG8833 on Node-Red - New version: After try to join all the cells in the previous one to look more realistic but without success, try to capture the images of the sensor and show them in the user interface.
+    1. Exec node: Print the list of measures read by the camera, 8x8.
+    2. Normalise data: Parse the values in JSON and obtain the maximun and minimun values of the current measure.
+    3. Colorise: Assign a color depending of the temperature of the pixel.
+    4. To be able to show it in the user interface, the image has to be converted to base64.
+    5. Image: Define the dimensions the image will have on the UI.
+    6. Template: To be able to be seen in the user inferface (dashboard).
+    [3.png]
+You can see here a video of how it works, where a han with 1, 2 and 3 fingers can be recognised way better than in the first version:
+[video].
+The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output) [Reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) [Reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
