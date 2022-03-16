@@ -33,7 +33,7 @@ After a talk with the people that is working with the mice about the project, de
 * Added in Node-Red a switch to enable the flow or to stop it. Also added nodes to let save the values measured by the sensor in a CSV in the Desktop. Found helpful documentation [here](https://stackoverflow.com/questions/40089644/node-red-output-a-message-to-csv).
 Here is how the final scheme looks like.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/49677607/158590257-df0eedbd-1e5c-4b22-ab7c-f8f24d3c493b.png" width="280" height="600">
+<img src="https://user-images.githubusercontent.com/49677607/158590257-df0eedbd-1e5c-4b22-ab7c-f8f24d3c493b.png" width="600" height="200">
 </p>
 
 * PiCamera: Try to solve the problem with the timelines in the video, by changing the time writing in the screen to the global time, but the error still persists.
@@ -48,7 +48,7 @@ Here is how the final scheme looks like.
         3. In HTML, write the disposition of the boxes to make a map of 32x32.
     3. Template: To be able to be seen in the user inferface (dashboard).
 <p align="center">
-<img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="280" height="600">
+<img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="600" height="200">
 </p>
 You can see here a video of how it works, where a hand with 2 fingers can be recognised:
 
@@ -62,7 +62,7 @@ You can see here a video of how it works, where a hand with 2 fingers can be rec
     5. Image: Define the dimensions the image will have on the UI.
     6. Template: To be able to be seen in the user inferface (dashboard).
 <p align="center">
-<img src="https://user-images.githubusercontent.com/49677607/158590640-4da97210-ffe5-4eba-8350-b29d900f01ab.png" width="280" height="600">
+<img src="https://user-images.githubusercontent.com/49677607/158590640-4da97210-ffe5-4eba-8350-b29d900f01ab.png" width="600" height="200">
 </p>
 
 You can see here a video of how it works, where a han with 1, 2 and 3 fingers can be recognised way better than in the first version:
