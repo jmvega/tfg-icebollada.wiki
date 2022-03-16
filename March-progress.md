@@ -67,6 +67,6 @@ You can see here a video of how it works, where a hand with 2 fingers can be rec
 
 You can see here a video of how it works, where a han with 1, 2 and 3 fingers can be recognised way better than in the first version:
 
-    ![here](https://user-images.githubusercontent.com/49677607/158590800-154f56ee-9e84-4dc6-ba05-3eb467574847.mp4)
+![here](https://user-images.githubusercontent.com/49677607/158590800-154f56ee-9e84-4dc6-ba05-3eb467574847.mp4)
 
 The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output), [reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) and [reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
