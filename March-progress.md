@@ -62,7 +62,7 @@ You can see here a video of how it works, where a hand with 2 fingers can be rec
     5. Image: Define the dimensions the image will have on the UI.
     6. Template: To be able to be seen in the user inferface (dashboard).
 <p align="center">
-<img src="https://user-images.githubusercontent.com/49677607/158590640-4da97210-ffe5-4eba-8350-b29d900f01ab.png" width="800" height="200">
+<img src="https://user-images.githubusercontent.com/49677607/158590640-4da97210-ffe5-4eba-8350-b29d900f01ab.png" width="800" height="150">
 </p>
 
 You can see here a video of how it works, where a han with 1, 2 and 3 fingers can be recognised way better than in the first version:
