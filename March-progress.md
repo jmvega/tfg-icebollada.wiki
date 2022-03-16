@@ -51,8 +51,9 @@ Here is how the final scheme looks like.
 <img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="600" height="200">
 </p>
 You can see here a video of how it works, where a hand with 2 fingers can be recognised:
-
-![here](https://user-images.githubusercontent.com/49677607/158590493-49d19cb0-579e-4413-8006-b60f015178c3.mp4)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/49677607/158590493-49d19cb0-579e-4413-8006-b60f015178c3.mp4" alt="animated" />
+</p>
 
 * AMG8833 on Node-Red - New version: After try to join all the cells in the previous one to look more realistic but without success, try to capture the images of the sensor and show them in the user interface.
     1. Exec node: Print the list of measures read by the camera, 8x8.
@@ -69,6 +70,5 @@ You can see here a video of how it works, where a han with 1, 2 and 3 fingers ca
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/158590800-154f56ee-9e84-4dc6-ba05-3eb467574847.mp4" alt="animated" />
 </p>
-![here](https://user-images.githubusercontent.com/49677607/158590800-154f56ee-9e84-4dc6-ba05-3eb467574847.mp4)
 
 The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output), [reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) and [reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
