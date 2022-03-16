@@ -32,7 +32,9 @@ After a talk with the people that is working with the mice about the project, de
 
 * Added in Node-Red a switch to enable the flow or to stop it. Also added nodes to let save the values measured by the sensor in a CSV in the Desktop. Found helpful documentation [here](https://stackoverflow.com/questions/40089644/node-red-output-a-message-to-csv).
 Here is how the final scheme looks like.
-[1.png]
+<p align="center">
+<img src="https://user-images.githubusercontent.com/49677607/158590257-df0eedbd-1e5c-4b22-ab7c-f8f24d3c493b.png" width="280" height="600">
+</p>
 
 * PiCamera: Try to solve the problem with the timelines in the video, by changing the time writing in the screen to the global time, but the error still persists.
 
@@ -45,9 +47,12 @@ Here is how the final scheme looks like.
         2. Calculate the color of the box depending of the temperature in a range between indigo and red.
         3. In HTML, write the disposition of the boxes to make a map of 32x32.
     3. Template: To be able to be seen in the user inferface (dashboard).
-[2.png]
+<p align="center">
+<img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="280" height="600">
+</p>
 You can see here a video of how it works, where a hand with 2 fingers can be recognised:
-[video]
+
+![here](https://user-images.githubusercontent.com/49677607/158590493-49d19cb0-579e-4413-8006-b60f015178c3.mp4)
 
 * AMG8833 on Node-Red - New version: After try to join all the cells in the previous one to look more realistic but without success, try to capture the images of the sensor and show them in the user interface.
     1. Exec node: Print the list of measures read by the camera, 8x8.
@@ -56,7 +61,12 @@ You can see here a video of how it works, where a hand with 2 fingers can be rec
     4. To be able to show it in the user interface, the image has to be converted to base64.
     5. Image: Define the dimensions the image will have on the UI.
     6. Template: To be able to be seen in the user inferface (dashboard).
-    [3.png]
+<p align="center">
+<img src="https://user-images.githubusercontent.com/49677607/158590640-4da97210-ffe5-4eba-8350-b29d900f01ab.png" width="280" height="600">
+</p>
+
 You can see here a video of how it works, where a han with 1, 2 and 3 fingers can be recognised way better than in the first version:
-[video].
-The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output) [Reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) [Reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
+
+![here](https://user-images.githubusercontent.com/49677607/158590800-154f56ee-9e84-4dc6-ba05-3eb467574847.mp4)
+
+The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output), [reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) and [reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
