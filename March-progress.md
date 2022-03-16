@@ -48,7 +48,7 @@ Here is how the final scheme looks like.
         3. In HTML, write the disposition of the boxes to make a map of 32x32.
     3. Template: To be able to be seen in the user inferface (dashboard).
 <p align="center">
-<img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="600" height="200">
+<img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="600" height="150">
 </p>
 You can see here a video of how it works, where a hand with 2 fingers can be recognised:
 <p align="center">
