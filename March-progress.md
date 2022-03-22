@@ -60,3 +60,22 @@ You can see here a video of how it works, where a hand with 2 fingers can be rec
 You can see here a video of how it works, where a han with 1, 2 and 3 fingers can be recognised way better than in the first version:
 [video].
 The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output) [Reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) [Reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
+
+# Third week
+
+* Keep trying to solve the problem of the speed in the videos. Found [this](https://picamera.readthedocs.io/en/release-1.13/faq.html) information and change the code according to it, but no improvements obtained. Also tried with different configurations:
+    * Video formats: .avi, .mp4, .h264...
+    * With and without opencv
+    * Changing the framerate (found [here](https://raspberrypi.stackexchange.com/questions/88185/wrong-timing-in-picamera-video-capture))
+
+* Added security to Node-Red platform: Added a username and a password that will be uselful and necessary for the privacy. Useful [video](https://www.youtube.com/watch?v=2W5FCicAhbg) and [documentation](https://nodered.org/docs/user-guide/runtime/securing-node-red#http-node-security)
+
+* Water level sensor: After try all possible options to make it work with digital reads, bought a MCP3008 Analog to Digital converter to make it work as it should. 
+    * Connect the sensor and the ADC to the raspberry following [this steps](https://www.techcoil.com/blog/how-to-use-mcp3008-i-p-chip-to-help-your-raspberry-pi-read-digital-data-from-analog-sensors/).
+    * Try the [code](https://kookye.com/2017/06/01/design-a-water-level-detector-through-a-raspberry-pi-board-and-water-level-sensor/). The result is that finally the sensor is is giveng different values depending on the level of the water.
+
+* MCP3008: The analog to digital conversor requires some [changes](https://denicz.info/2020/11/07/how-to-read-out-analog-signals-sensors-potentiometers-etc-with-raspberry-spi-and-mcp3008/) to work properly. The code found in that link will be uselful for the development of the water sensor level code.
+    * Implementation on Node-Red: After many attemps to try to get the percentage of the level of water I have realised (said by other users as well) that this sensor is not precise enough. 
+    What I have decided to do is stablish some ranges of low, low-medium, low-high and high water by testing many times to get the appropiate ranges with the values provided by the ADC.
+    I have got a more appropiate [widget on node-red](flows.nodered.org/node/node-red-contrib-ui-level).
+    
