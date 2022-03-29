@@ -18,7 +18,7 @@ Implementation of sensors
 # Third week
 
 * PiCamera: [Installation](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera) and test of the camera.
-    * Object recognition: Information found for the object detection. For embebeed systems as raspberry, TensorFlow Lite is a good option. Installation following [this video](https://www.youtube.com/watch?v=mNjXEybFn98).
+    * Object recognition: Information found for the object detection. For embedded systems as raspberry, TensorFlow Lite is a good option. Installation following [this video](https://www.youtube.com/watch?v=mNjXEybFn98).
     * Mice dataset: Default dataset of TensoFlow Lite hasn't got any dataset to recognize mice.
     Since I haven't found any mice dataset so far to try with the PiCamera and TensorFlow Lite, I have collected 60 pictures of mice and labeled them as mouse with [labelImg](https://pypi.org/project/labelImg/) following [this video](https://www.youtube.com/watch?v=-ZyFYniGUsw), training a model for object detection using my own data of mice.
     The dataset has been trained with different models. Selection of the best model to do the detection based on [this video](https://www.youtube.com/watch?v=twtBcfonSyE).
