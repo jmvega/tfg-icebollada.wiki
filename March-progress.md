@@ -82,7 +82,9 @@ The changes are based on these references: [Reference 1](https://flows.nodered.o
     * Changing the framerate (found [here](https://raspberrypi.stackexchange.com/questions/88185/wrong-timing-in-picamera-video-capture))
 
 * Added security to Node-Red platform: Added a username and a password that will be uselful and necessary for the privacy. Useful [video](https://www.youtube.com/watch?v=2W5FCicAhbg) and [documentation](https://nodered.org/docs/user-guide/runtime/securing-node-red#http-node-security)
-https://user-images.githubusercontent.com/49677607/160899025-f9473821-65c7-4907-9551-0426710d97aa.mp4
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/49677607/160899025-f9473821-65c7-4907-9551-0426710d97aa.mp4" alt="animated" />
+</p>
 
 It also ask for the login in other devices:
 <p align="center">
@@ -123,10 +125,8 @@ I have also tried the same code in a computer but the problem is there as well.
     * To add buttons to actiave and deactivate the camera: [This video](https://www.youtube.com/watch?v=0meTbQQaosU) has been useful to develop this feature.
     * Show it in the user interface with the template node.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/49677607/160899323-674a478d-fee6-4178-ba64-0cf6b4ec1985.mp4" alt="animated" />
+  <img src="https://user-images.githubusercontent.com/49677607/160899623-c8ec91e8-3e2e-4fdd-8a11-98b1277416bf.mp4" alt="animated" />
 </p>
-
-
 
 * Pi cam in node-red: Integration of the pi camera in node-red with a web server using flask.
     * First contact with [multiple buttons](https://predictivehacks.com/?all-tips=how-to-add-action-buttons-in-flask).
