@@ -73,6 +73,7 @@ You can see here a video of how it works, where a han with 1, 2 and 3 fingers ca
 
 The changes are based on these references: [Reference 1](https://flows.nodered.org/node/node-red-contrib-image-output), [reference 2](https://discourse.nodered.org/t/displaying-an-image-in-dashboard-from-a-url/27912/5) and [reference 3](https://discourse.nodered.org/t/how-to-generate-an-image-from-the-8x8-raw-heat-map-data-of-an-amg8833-thermal-sensor/31604).
 
+
 # Third week
 
 * Keep trying to solve the problem of the speed in the videos. Found [this](https://picamera.readthedocs.io/en/release-1.13/faq.html) information and change the code according to it, but no improvements obtained. Also tried with different configurations:
@@ -81,6 +82,12 @@ The changes are based on these references: [Reference 1](https://flows.nodered.o
     * Changing the framerate (found [here](https://raspberrypi.stackexchange.com/questions/88185/wrong-timing-in-picamera-video-capture))
 
 * Added security to Node-Red platform: Added a username and a password that will be uselful and necessary for the privacy. Useful [video](https://www.youtube.com/watch?v=2W5FCicAhbg) and [documentation](https://nodered.org/docs/user-guide/runtime/securing-node-red#http-node-security)
+https://user-images.githubusercontent.com/49677607/160899025-f9473821-65c7-4907-9551-0426710d97aa.mp4
+
+It also ask for the login in other devices:
+<p align="center">
+<img src="hhttps://user-images.githubusercontent.com/49677607/160899238-4ecbc769-414b-4d2c-8e5a-c6fd8fa0a8ff.PNG" width="700" height="200">
+</p>
 
 * Water level sensor: After try all possible options to make it work with digital reads, bought a MCP3008 Analog to Digital converter to make it work as it should. 
     * Try the [code](https://kookye.com/2017/06/01/design-a-water-level-detector-through-a-raspberry-pi-board-and-water-level-sensor/). The result is that finally the sensor is is giveng different values depending on the level of the water.
@@ -101,6 +108,7 @@ The changes are based on these references: [Reference 1](https://flows.nodered.o
     
 
 # Fourth week
+
 * Keep trying to find a solution for the duration of the videos. 
 After some tries, I have found that, for example, the duration of a record of 60 seconds turns into a video of 68.8, with a framerate of 25. The total number of frames should be (60 * 25 = 1500) 1500 frames but after count them are 1721 (68.8 * 25).
 So the problem is that the camera is creating more frames that it should, but not found a solution to this problem yet.
@@ -114,9 +122,17 @@ I have also tried the same code in a computer but the problem is there as well.
     To be able to show the image, I have mix the code that made it work in local and the simple base code of flask.
     * To add buttons to actiave and deactivate the camera: [This video](https://www.youtube.com/watch?v=0meTbQQaosU) has been useful to develop this feature.
     * Show it in the user interface with the template node.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/49677607/160899323-674a478d-fee6-4178-ba64-0cf6b4ec1985.mp4" alt="animated" />
+</p>
+
+
 
 * Pi cam in node-red: Integration of the pi camera in node-red with a web server using flask.
     * First contact with [multiple buttons](https://predictivehacks.com/?all-tips=how-to-add-action-buttons-in-flask).
     * Create a server to reproduce the image recorded by the piCam and added a button to start/stop the recording of video.[This example](https://towardsdatascience.com/camera-app-with-flask-and-opencv-bd147f6c0eec) has been used and modified to obtain the server as we wanted.
     * Show it in the user interface with the template node.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/49677607/160899342-555ead6b-4677-4e0c-87ab-32057d257c23.mp4" alt="animated" />
+</p>
 
