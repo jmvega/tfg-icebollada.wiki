@@ -88,7 +88,7 @@ The changes are based on these references: [Reference 1](https://flows.nodered.o
 
 It also ask for the login in other devices:
 <p align="center">
-<img src="hhttps://user-images.githubusercontent.com/49677607/160899238-4ecbc769-414b-4d2c-8e5a-c6fd8fa0a8ff.PNG" width="700" height="200">
+<img src="https://user-images.githubusercontent.com/49677607/160899238-4ecbc769-414b-4d2c-8e5a-c6fd8fa0a8ff.PNG" width="700" height="200">
 </p>
 
 * Water level sensor: After try all possible options to make it work with digital reads, bought a MCP3008 Analog to Digital converter to make it work as it should. 
@@ -125,7 +125,7 @@ I have also tried the same code in a computer but the problem is there as well.
     * To add buttons to actiave and deactivate the camera: [This video](https://www.youtube.com/watch?v=0meTbQQaosU) has been useful to develop this feature.
     * Show it in the user interface with the template node.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/49677607/160899623-c8ec91e8-3e2e-4fdd-8a11-98b1277416bf.mp4" alt="animated" />
+  <img src="https://user-images.githubusercontent.com/49677607/160900033-5ce8b24b-f51a-4f04-8b12-1bd2a4f48861.mp4" alt="animated" />
 </p>
 
 * Pi cam in node-red: Integration of the pi camera in node-red with a web server using flask.
