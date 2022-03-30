@@ -91,4 +91,29 @@ The changes are based on these references: [Reference 1](https://flows.nodered.o
     What I have decided to do is stablish some ranges of low, low-medium, low-high and high water by testing many times to get the appropiate ranges with the values provided by the ADC.
     I have got a more appropiate [widget on node-red](flows.nodered.org/node/node-red-contrib-ui-level).
     Here is a video of how the sensor is working:
+
+* MQ-135: Sensor to measure the ammonia among other different gases. 
+    * Connection of the sensor with the ADC and read the [documentation](https://www.olimex.com/Products/Components/Sensors/Gas/SNS-MQ135/resources/SNS-MQ135.pdf)
+    * Preheat the sensor: The sensor has been measuring normal conditions during 26 hours.
     
+
+# Fourth week
+* Keep trying to find a solution for the duration of the videos. 
+After some tries, I have found that, for example, the duration of a record of 60 seconds turns into a video of 68.8, with a framerate of 25. The total number of frames should be (60 * 25 = 1500) 1500 frames but after count them are 1721 (68.8 * 25).
+So the problem is that the camera is creating more frames that it should, but not found a solution to this problem yet.
+I have also tried the same code in a computer but the problem is there as well.
+
+* Water level sensor: Try to turn the sensor measure from ranges into a percentage, but the measure is not precise and the maximum value variates depending on the moment of measure.
+
+* Seek camera in node-red: Integration of the thermal seek camera in the user interface of node-red, with a web server using flask.
+    * [Flask installation](https://towardsdatascience.com/python-webserver-with-flask-and-raspberry-pi-398423cc6f5d)
+    * To show the image on the server: [This video](https://www.youtube.com/watch?v=-4v4A550K3w) has been useful to understand how flask works and to have a first contact to it.
+    To be able to show the image, I have mix the code that made it work in local and the simple base code of flask.
+    * To add buttons to actiave and deactivate the camera: [This video](https://www.youtube.com/watch?v=0meTbQQaosU) has been useful to develop this feature.
+    * Show it in the user interface with the template node.
+
+* Pi cam in node-red: Integration of the pi camera in node-red with a web server using flask.
+    * First contact with [multiple buttons](https://predictivehacks.com/?all-tips=how-to-add-action-buttons-in-flask).
+    * Create a server to reproduce the image recorded by the piCam and added a button to start/stop the recording of video.[This example](https://towardsdatascience.com/camera-app-with-flask-and-opencv-bd147f6c0eec) has been used and modified to obtain the server as we wanted.
+    * Show it in the user interface with the template node.
+
