@@ -15,7 +15,7 @@ After a talk with the people that is working with the mice about the project, de
 * Look for a sensor to measure the ammonia: MQ-135. This value is very important to be taken int account in the laboratory, so will be implemented in the project.
 
 * Find a tool for the user interface: Node-Red.
-    * [Installation](nodered.org/docs/getting-started/raspberrypi) on the raspberry pi.
+    * [Installation](https://nodered.org/docs/getting-started/raspberrypi) on the raspberry pi.
     * Learn how it works. [This video](https://www.youtube.com/watch?v=TlPOQHjNqwk) has been very useful.
     * Try it with AM2315 sensor. 
     * As you can see in the next video, is working in a room with high humidity, that is reduced when the sensor is moved to the window.
