@@ -5,4 +5,4 @@ In this wiki there is the progress of the development of my Bachelor's Degree Fi
 * [December](https://github.com/jmvega/tfg-icebollada/wiki/December-progress)
 * [February](https://github.com/jmvega/tfg-icebollada/wiki/February-progress)
 * [March](https://github.com/jmvega/tfg-icebollada/wiki/March-progress)
-* [zApril](https://github.com/jmvega/tfg-icebollada/wiki/April-progress)
+* [April](https://github.com/jmvega/tfg-icebollada/wiki/April-progress)
