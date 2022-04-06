@@ -1,13 +1,15 @@
 # First week
 * Creation the model of sensors with fritzing and write the use of all of them.
 * Join all the sensors that work with I2C connection by connecting as in previous scheme, since they have different addresses. It can be seen that now I2C recognises two sensors.
-![two_i2c](https://user-images.githubusercontent.com/49677607/161975400-0dc02674-51c3-4f21-b621-830d744ae500.png)
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/49677607/161975400-0dc02674-51c3-4f21-b621-830d744ae500.png" width="280" height="600">
+</p>
 * Try if all the sensors together work properly.
     * Problems: 
         * The sensors that work with I2C (AMG8833, BME680 and AM2315) didn't appear in the I2C scan. 
         After some reboots, modifications on configuration files and some time, AMG8833 and BME680 have been detected. Doesn't really now where the problem is.
         * AM2315 doesn't appear. Found the same problem [in this forum](https://forums.adafruit.com/viewtopic.php?f=19&t=178326) but the solution with the exception doesn't work.
         If is connected to 5V, sometimes works, but sometimes I2C keeps not detecting.
-![three_i2c](https://user-images.githubusercontent.com/49677607/161975429-c57277ad-09fa-4b95-a894-04cc3eb94ad5.png)
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/49677607/161975429-c57277ad-09fa-4b95-a894-04cc3eb94ad5.png" width="280" height="600">
+</p>
