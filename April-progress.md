@@ -4,6 +4,7 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/49677607/161975400-0dc02674-51c3-4f21-b621-830d744ae500.png" width="500" height="200">
 </p>
+
 * Try if all the sensors together work properly.
     * Problems: 
         * The sensors that work with I2C (AMG8833, BME680 and AM2315) didn't appear in the I2C scan. 
