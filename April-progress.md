@@ -2,7 +2,7 @@
 * Creation the model of sensors with fritzing and write the use of all of them.
 * Join all the sensors that work with I2C connection by connecting as in previous scheme, since they have different addresses. It can be seen that now I2C recognises two sensors.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/49677607/161975400-0dc02674-51c3-4f21-b621-830d744ae500.png" width="280" height="600">
+<img src="https://user-images.githubusercontent.com/49677607/161975400-0dc02674-51c3-4f21-b621-830d744ae500.png" width="400" height="200">
 </p>
 * Try if all the sensors together work properly.
     * Problems: 
