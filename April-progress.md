@@ -23,3 +23,7 @@
 * Create a view of the connections using [fritzing](https://fritzing.org).
 * Convert the codes of each sensor to classes.
 * Create a diagram of the classes with UMLET.
+https://www.teachmemicro.com/mq-135-air-quality-sensor-tutorial/
+https://forum.arduino.cc/t/mq135-nh3-right-value-of-ppm/485354/4
+https://circuitdigest.com/microcontroller-projects/interfacing-mq135-gas-sensor-with-arduino-to-measure-co2-levels-in-ppm
+
