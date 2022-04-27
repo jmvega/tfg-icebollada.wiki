@@ -21,6 +21,17 @@
     * Also observed that after some time measuring water, it starts to rust.
 * Starting to write the paper.
 * Create a view of the connections using [fritzing](https://fritzing.org).
-* Convert the codes of each sensor to classes.
-* Create a diagram of the classes with UMLET.
+* Get a first diagram of the classes of the sensor with UMLet.
+
+# Third/Fourth week
+* Improve the UMLet diagram.
+* Convert all the python files created into classes following the UMLet diagram.
+    * Add one thread for each sensor to have a main file working for each sensor and save all the information in a csv file.
+* Integrate all the sensors in Node-Red.
+    * Adding a button to start/stop the system. Also added a led in the board that is on or off depending on the state of the system.
+    * Using a exec node to execute the main file.
+    * Using multiple node functions (one per sensor) to process the output given by the exec node to obtain the value of the sensor that has to be processed.
+    * Adding different widgets to let the user understand easily the state of each sensor.
+* Since the problem of the water level sensor persists, added in Node-Red a calibration button to calculate the ranges each time basing on the maximum level of water value.
+* BME680: Added a function to calculate the air quality, after a preheat of 50 readings, based on the gas resistence and the humidity of the environment. The air quality is measured in %. 
 
