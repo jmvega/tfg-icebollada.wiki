@@ -25,6 +25,9 @@
 ![1-UMLet](https://user-images.githubusercontent.com/49677607/165578445-6e72cb35-d4df-411d-a0bb-57096add2778.jpeg)
 
 # Third/Fourth week
+* Try to approximate the behavior of the water level sensor to an equation to better get the values. As can be observed is u = 5.7*e^(0.0183x)
+![equation_waterlev](https://user-images.githubusercontent.com/49677607/165579561-af95e17e-22b9-4de0-a415-8dad4dbf09c9.png)
+    * Observed that is valid for some reads, but not for all.
 * Improve the UMLet diagram.
 ![2-UMLet](https://user-images.githubusercontent.com/49677607/165578573-e03b233c-5acf-4372-b6b8-cd83fa2ea7ff.png)
 
