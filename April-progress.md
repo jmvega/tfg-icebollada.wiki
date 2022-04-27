@@ -22,9 +22,12 @@
 * Starting to write the paper.
 * Create a view of the connections using [fritzing](https://fritzing.org).
 * Get a first diagram of the classes of the sensor with UMLet.
+![1-UMLet](https://user-images.githubusercontent.com/49677607/165578445-6e72cb35-d4df-411d-a0bb-57096add2778.jpeg)
 
 # Third/Fourth week
 * Improve the UMLet diagram.
+![2-UMLet](https://user-images.githubusercontent.com/49677607/165578573-e03b233c-5acf-4372-b6b8-cd83fa2ea7ff.png)
+
 * Convert all the python files created into classes following the UMLet diagram.
     * Add one thread for each sensor to have a main file working for each sensor and save all the information in a csv file.
 * Integrate all the sensors in Node-Red.
