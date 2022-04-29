@@ -29,7 +29,7 @@
 ![equation_waterlev](https://user-images.githubusercontent.com/49677607/165579561-af95e17e-22b9-4de0-a415-8dad4dbf09c9.png)
     * Observed that is valid for some reads, but not for all.
 * Improve the UMLet diagram.
-![2-UMLet](https://user-images.githubusercontent.com/49677607/165578573-e03b233c-5acf-4372-b6b8-cd83fa2ea7ff.png)
+![2-UMLet](https://user-images.githubusercontent.com/49677607/165997640-040ac8e1-ebfa-4188-adf2-372bcc0c03cb.jpeg)
 
 * Convert all the python files created into classes following the UMLet diagram.
     * Add one thread for each sensor to have a main file working for each sensor and save all the information in a csv file.
