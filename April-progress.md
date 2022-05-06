@@ -35,3 +35,4 @@
 * Since the problem of the water level sensor persists, added in Node-Red a calibration button to calculate the ranges each time basing on the maximum level of water value.
 * BME680: Added a function to calculate the air quality, after a preheat of 50 readings, based on the gas resistence and the humidity of the environment. The air quality is measured in %. 
 
+https://www.youtube.com/watch?v=R-hkzqjRMwM
