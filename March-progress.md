@@ -9,7 +9,7 @@ After a talk with the people that is working with the mice about the project, de
     * Weight of the video: The weight obtained for a 1 hour video is 430MB
     * Video compression: The compression requires around 10 seconds for a 1 hour video.
     * Tried the mice detector done in February with the video the laboratory provided me. The dataset is too little to detect the different mice in these conditions.
-![](https://user-images.githubusercontent.com/49677607/157486818-b4340b94-1214-4652-9d6d-15e2543a7f2a.mp4)
+![l](https://user-images.githubusercontent.com/49677607/157486818-b4340b94-1214-4652-9d6d-15e2543a7f2a.mp4)
 
 
 * Look for a sensor to measure the ammonia: MQ-135. This value is very important to be taken int account in the laboratory, so will be implemented in the project.
