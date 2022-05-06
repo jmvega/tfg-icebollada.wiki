@@ -9,6 +9,8 @@ After a talk with the people that is working with the mice about the project, de
     * Weight of the video: The weight obtained for a 1 hour video is 430MB
     * Video compression: The compression requires around 10 seconds for a 1 hour video.
     * Tried the mice detector done in February with the video the laboratory provided me. The dataset is too little to detect the different mice in these conditions.
+    [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/mice_detector.jpeg)](https://youtu.be/7_xzQP4739Q "Mice detector")
+
 ![](https://user-images.githubusercontent.com/49677607/157486818-b4340b94-1214-4652-9d6d-15e2543a7f2a.mp4)
 
 
@@ -19,6 +21,9 @@ After a talk with the people that is working with the mice about the project, de
     * Learn how it works. [This video](https://www.youtube.com/watch?v=TlPOQHjNqwk) has been very useful.
     * Try it with AM2315 sensor. 
     * As you can see in the next video, is working in a room with high humidity, that is reduced when the sensor is moved to the window.
+    [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/AM2315.jpeg)](https://youtu.be/fAsG9yDdaLg "AM2315 nodered")
+
+    
 ![here](https://user-images.githubusercontent.com/49677607/157417944-80bf9e20-ced6-4ea7-b3c1-f1c88ddff10d.mp4
 )
     * Also thanks to Node-Red, we can see the results in the phone:
@@ -51,6 +56,9 @@ Here is how the final scheme looks like.
 <img src="https://user-images.githubusercontent.com/49677607/158590374-52a10e09-3da2-4f9b-a4f5-104b1b40cfaf.png" width="600" height="150">
 </p>
 You can see here a video of how it works, where a hand with 2 fingers can be recognized:
+
+[![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/v1.jpeg)](https://youtu.be/zJK2UYGipvw "Version1 AMG8833")
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/158590493-49d19cb0-579e-4413-8006-b60f015178c3.mp4" alt="animated" />
 </p>
@@ -67,6 +75,8 @@ You can see here a video of how it works, where a hand with 2 fingers can be rec
 </p>
 
 You can see here a video of how it works, where a hand with 1, 2 and 3 fingers can be recognized way better than in the first version:
+    [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/v2.jpeg)](https://www.youtube.com/shorts/zJK2UYGipvw "Version2 AMG8833")
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/158590800-154f56ee-9e84-4dc6-ba05-3eb467574847.mp4" alt="animated" />
 </p>
@@ -82,6 +92,8 @@ The changes are based on these references: [Reference 1](https://flows.nodered.o
     * Changing the framerate (found [here](https://raspberrypi.stackexchange.com/questions/88185/wrong-timing-in-picamera-video-capture))
 
 * Added security to Node-Red platform: Added a username and a password that will be useful and necessary for the privacy. Useful [video](https://www.youtube.com/watch?v=2W5FCicAhbg) and [documentation](https://nodered.org/docs/user-guide/runtime/securing-node-red#http-node-security)
+   [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/login.jpeg)](https://youtu.be/kPOPXRbsQmw "Login")
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/160899025-f9473821-65c7-4907-9551-0426710d97aa.mp4" alt="animated" />
 </p>
@@ -100,6 +112,8 @@ It also ask for the login in other devices:
     What I have decided to do is set up some ranges of low, low-medium, low-high and high water by testing many times to get the appropriate ranges with the values provided by the ADC.
     I have got a more appropriate [widget on node-red](https://flows.nodered.org/node/node-red-contrib-ui-level).
     Here is a video of how the sensor is working:
+    [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/waterlevel.jpeg)](https://youtu.be/bWP4ifBTRz0 "Water level")
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/159488507-2224cf3e-7d39-4b22-b1d4-8dd6ca5a3ae1.mp4" alt="animated" />
 </p>
@@ -124,6 +138,8 @@ I have also tried the same code in a computer but the problem is there as well.
     To be able to show the image, I have mix the code that made it work in local and the simple base code of flask.
     * To add buttons to activate and deactivate the camera: [This video](https://www.youtube.com/watch?v=0meTbQQaosU) has been useful to develop this feature.
     * Show it in the user interface with the template node.
+    [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/seekcam.jpeg)](https://youtu.be/R2IlAWEXJ6I "Seek camera")
+    
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/160900434-98346039-4ed7-4051-94bf-008ff2641723.mp4" alt="animated" />
 </p>
@@ -132,6 +148,8 @@ I have also tried the same code in a computer but the problem is there as well.
     * First contact with [multiple buttons](https://predictivehacks.com/?all-tips=how-to-add-action-buttons-in-flask).
     * Create a server to reproduce the image recorded by the piCam and added a button to start/stop the recording of video.[This example](https://towardsdatascience.com/camera-app-with-flask-and-opencv-bd147f6c0eec) has been used and modified to obtain the server as we wanted.
     * Show it in the user interface with the template node.
+    [![IMAGE ALT TEXT](https://github.com/jmvega/tfg-icebollada/blob/main/media/picam.jpeg)](https://youtu.be/rqnxl_RQk-U "Picamera")
+    
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49677607/160899342-555ead6b-4677-4e0c-87ab-32057d257c23.mp4" alt="animated" />
 </p>
